@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Trained weights: never in git (15.7 MB + 1.86 MB + 295 KB).
+# They are distributed separately; see "What is not in this repository" in README.md.
+models/*.pth
+*.pth
+
+# Dataset images: ~400 MB. The CSV label tables ARE committed; the images are not.
+datasets/**/*.jpg
+datasets/**/*.jpeg
+datasets/**/*.png

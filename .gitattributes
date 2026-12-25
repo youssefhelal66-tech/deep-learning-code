@@ -1,0 +1,16 @@
+# Keep line endings stable across Windows and Linux members.
+* text=auto eol=lf
+
+*.py    text
+*.md    text
+*.csv   text
+*.html  text
+*.txt   text
+*.sh    text eol=lf
+
+# Binaries: never diff, never convert.
+*.pth   binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.zip   binary
